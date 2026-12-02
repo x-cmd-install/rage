@@ -14,13 +14,13 @@ x install rage
 
 ## 代码洞察
 
-合计: **19,446** 行代码（覆盖前 5 种语言、共 **143** 个文件）。
+合计: **20,068** 行代码（覆盖前 5 种语言、共 **144** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 14,942 | 624 | 1,908 | 62 |
+| Rust | 15,561 | 626 | 1,971 | 63 |
 | FreeMarker | 2,400 | 0 | 969 | 14 |
-| Toml | 2,091 | 99 | 406 | 65 |
+| Toml | 2,094 | 99 | 406 | 65 |
 | Pan | 10 | 3 | 7 | 1 |
 | Json | 3 | 0 | 0 | 1 |
 
@@ -42,45 +42,45 @@ x install rage
 
 ## 发布
 
-- **最新版本**: `v0.12.1` (2026-07-14)
+- **最新版本**: `v0.13.0` (2026-12-01)
 - **最近提交**: 2026-12-01
 - **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 3,756 · **Fork**: 172 · **开放 issue**: 237 · **贡献者**: 38
+- **Star**: 3,759 · **Fork**: 174 · **开放 issue**: 237 · **贡献者**: 38
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 337 · **开放 PR**: 19 · **已关闭 issue**: 191 · **开放 issue**: 46 · **提交数**: 1582
+- **发布数**: 27 · **已合并 PR**: 340 · **开放 PR**: 19 · **已关闭 issue**: 194 · **开放 issue**: 43 · **提交数**: 1598
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 7 | 2 | 1 | 3 | 34 |
-| last60d | 2026-10-02 | 0 | 7 | 2 | 4 | 3 | 34 |
-| 90d | 2026-09-02 | 0 | 7 | 2 | 5 | 6 | 34 |
-| last180d | 2026-06-04 | 4 | 16 | 5 | 10 | 7 | 59 |
-| 360d | 2025-12-06 | 5 | 31 | 7 | 20 | 9 | 102 |
-| last720d | 2024-12-11 | 8 | 35 | 12 | 28 | 18 | 165 |
+| 30d | 2026-11-02 | 1 | 10 | 2 | 3 | 1 | 47 |
+| last60d | 2026-10-03 | 1 | 10 | 2 | 6 | 1 | 47 |
+| 90d | 2026-09-03 | 1 | 10 | 2 | 8 | 3 | 47 |
+| last180d | 2026-06-05 | 5 | 19 | 5 | 13 | 4 | 72 |
+| 360d | 2025-12-07 | 6 | 31 | 7 | 23 | 6 | 115 |
+| last720d | 2024-12-12 | 9 | 38 | 12 | 31 | 15 | 181 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [rage-musl_0.12.1-1_amd64.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage-musl_0.12.1-1_amd64.deb) | 1.4 MiB | `runtime/deb/amd64` |
-| [rage-musl_0.12.1-1_arm64.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage-musl_0.12.1-1_arm64.deb) | 1.2 MiB | `runtime/deb/arm64` |
-| [rage-musl_0.12.1-1_armhf.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage-musl_0.12.1-1_armhf.deb) | 1.2 MiB | `runtime/deb/armhf` |
-| [rage-v0.12.1-arm64-darwin.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-arm64-darwin.tar.gz) | 2.7 MiB | `native/darwin/arm64` |
-| [rage-v0.12.1-arm64-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-arm64-linux.tar.gz) | 2.9 MiB | `native/linux/arm64` |
-| [rage-v0.12.1-armv7-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-armv7-linux.tar.gz) | 2.8 MiB | `native/linux/arm` |
-| [rage-v0.12.1-x86_64-darwin.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-x86_64-darwin.tar.gz) | 2.8 MiB | `native/darwin/x64` |
-| [rage-v0.12.1-x86_64-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-x86_64-linux.tar.gz) | 4.9 MiB | `native/linux/x64` |
-| [rage-v0.12.1-x86_64-windows.zip](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-x86_64-windows.zip) | 2.4 MiB | `native/win/x64` |
-| [rage_0.12.1-1_amd64.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage_0.12.1-1_amd64.deb) | 1.8 MiB | `runtime/deb/amd64` |
-| [rage_0.12.1-1_arm64.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage_0.12.1-1_arm64.deb) | 1.2 MiB | `runtime/deb/arm64` |
-| [rage_0.12.1-1_armhf.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage_0.12.1-1_armhf.deb) | 1.2 MiB | `runtime/deb/armhf` |
+| [rage-musl_0.13.0-1_amd64.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_amd64.deb) | 1.5 MiB | `runtime/deb/amd64` |
+| [rage-musl_0.13.0-1_arm64.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_arm64.deb) | 1.3 MiB | `runtime/deb/arm64` |
+| [rage-musl_0.13.0-1_armhf.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_armhf.deb) | 1.3 MiB | `runtime/deb/armhf` |
+| [rage-v0.13.0-arm64-darwin.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-arm64-darwin.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
+| [rage-v0.13.0-arm64-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-arm64-linux.tar.gz) | 3.1 MiB | `native/linux/arm64` |
+| [rage-v0.13.0-armv7-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-armv7-linux.tar.gz) | 3.0 MiB | `native/linux/arm` |
+| [rage-v0.13.0-x86_64-darwin.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-darwin.tar.gz) | 3.0 MiB | `native/darwin/x64` |
+| [rage-v0.13.0-x86_64-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-linux.tar.gz) | 5.4 MiB | `native/linux/x64` |
+| [rage-v0.13.0-x86_64-windows.zip](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-windows.zip) | 2.6 MiB | `native/win/x64` |
+| [rage_0.13.0-1_amd64.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_amd64.deb) | 2.0 MiB | `runtime/deb/amd64` |
+| [rage_0.13.0-1_arm64.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_arm64.deb) | 1.3 MiB | `runtime/deb/arm64` |
+| [rage_0.13.0-1_armhf.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_armhf.deb) | 1.2 MiB | `runtime/deb/armhf` |
 
 ## 改进这些数据
 
@@ -91,4 +91,4 @@ rage 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:21:36Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:32:43Z._

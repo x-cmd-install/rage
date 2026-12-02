@@ -14,13 +14,13 @@ x install rage
 
 ## Code insight
 
-Total: **19,446** lines of code across **143** files in the top 5 languages.
+Total: **20,068** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 14,942 | 624 | 1,908 | 62 |
+| Rust | 15,561 | 626 | 1,971 | 63 |
 | FreeMarker | 2,400 | 0 | 969 | 14 |
-| Toml | 2,091 | 99 | 406 | 65 |
+| Toml | 2,094 | 99 | 406 | 65 |
 | Pan | 10 | 3 | 7 | 1 |
 | Json | 3 | 0 | 0 | 1 |
 
@@ -42,45 +42,45 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.12.1` (2026-07-14)
+- **Latest**: `v0.13.0` (2026-12-01)
 - **Last commit**: 2026-12-01
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 3,756 · **Forks**: 172 · **Open issues**: 237 · **Contributors**: 38
+- **Stars**: 3,759 · **Forks**: 174 · **Open issues**: 237 · **Contributors**: 38
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 337 · **Open PRs**: 19 · **Closed issues**: 191 · **Open issues**: 46 · **Commits**: 1582
+- **Releases**: 27 · **Merged PRs**: 340 · **Open PRs**: 19 · **Closed issues**: 194 · **Open issues**: 43 · **Commits**: 1598
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 7 | 2 | 1 | 3 | 34 |
-| last60d | 2026-10-02 | 0 | 7 | 2 | 4 | 3 | 34 |
-| 90d | 2026-09-02 | 0 | 7 | 2 | 5 | 6 | 34 |
-| last180d | 2026-06-04 | 4 | 16 | 5 | 10 | 7 | 59 |
-| 360d | 2025-12-06 | 5 | 31 | 7 | 20 | 9 | 102 |
-| last720d | 2024-12-11 | 8 | 35 | 12 | 28 | 18 | 165 |
+| 30d | 2026-11-02 | 1 | 10 | 2 | 3 | 1 | 47 |
+| last60d | 2026-10-03 | 1 | 10 | 2 | 6 | 1 | 47 |
+| 90d | 2026-09-03 | 1 | 10 | 2 | 8 | 3 | 47 |
+| last180d | 2026-06-05 | 5 | 19 | 5 | 13 | 4 | 72 |
+| 360d | 2025-12-07 | 6 | 31 | 7 | 23 | 6 | 115 |
+| last720d | 2024-12-12 | 9 | 38 | 12 | 31 | 15 | 181 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rage-musl_0.12.1-1_amd64.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage-musl_0.12.1-1_amd64.deb) | 1.4 MiB | `runtime/deb/amd64` |
-| [rage-musl_0.12.1-1_arm64.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage-musl_0.12.1-1_arm64.deb) | 1.2 MiB | `runtime/deb/arm64` |
-| [rage-musl_0.12.1-1_armhf.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage-musl_0.12.1-1_armhf.deb) | 1.2 MiB | `runtime/deb/armhf` |
-| [rage-v0.12.1-arm64-darwin.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-arm64-darwin.tar.gz) | 2.7 MiB | `native/darwin/arm64` |
-| [rage-v0.12.1-arm64-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-arm64-linux.tar.gz) | 2.9 MiB | `native/linux/arm64` |
-| [rage-v0.12.1-armv7-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-armv7-linux.tar.gz) | 2.8 MiB | `native/linux/arm` |
-| [rage-v0.12.1-x86_64-darwin.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-x86_64-darwin.tar.gz) | 2.8 MiB | `native/darwin/x64` |
-| [rage-v0.12.1-x86_64-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-x86_64-linux.tar.gz) | 4.9 MiB | `native/linux/x64` |
-| [rage-v0.12.1-x86_64-windows.zip](https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-x86_64-windows.zip) | 2.4 MiB | `native/win/x64` |
-| [rage_0.12.1-1_amd64.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage_0.12.1-1_amd64.deb) | 1.8 MiB | `runtime/deb/amd64` |
-| [rage_0.12.1-1_arm64.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage_0.12.1-1_arm64.deb) | 1.2 MiB | `runtime/deb/arm64` |
-| [rage_0.12.1-1_armhf.deb](https://github.com/str4d/rage/releases/download/v0.12.1/rage_0.12.1-1_armhf.deb) | 1.2 MiB | `runtime/deb/armhf` |
+| [rage-musl_0.13.0-1_amd64.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_amd64.deb) | 1.5 MiB | `runtime/deb/amd64` |
+| [rage-musl_0.13.0-1_arm64.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_arm64.deb) | 1.3 MiB | `runtime/deb/arm64` |
+| [rage-musl_0.13.0-1_armhf.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_armhf.deb) | 1.3 MiB | `runtime/deb/armhf` |
+| [rage-v0.13.0-arm64-darwin.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-arm64-darwin.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
+| [rage-v0.13.0-arm64-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-arm64-linux.tar.gz) | 3.1 MiB | `native/linux/arm64` |
+| [rage-v0.13.0-armv7-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-armv7-linux.tar.gz) | 3.0 MiB | `native/linux/arm` |
+| [rage-v0.13.0-x86_64-darwin.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-darwin.tar.gz) | 3.0 MiB | `native/darwin/x64` |
+| [rage-v0.13.0-x86_64-linux.tar.gz](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-linux.tar.gz) | 5.4 MiB | `native/linux/x64` |
+| [rage-v0.13.0-x86_64-windows.zip](https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-windows.zip) | 2.6 MiB | `native/win/x64` |
+| [rage_0.13.0-1_amd64.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_amd64.deb) | 2.0 MiB | `runtime/deb/amd64` |
+| [rage_0.13.0-1_arm64.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_arm64.deb) | 1.3 MiB | `runtime/deb/arm64` |
+| [rage_0.13.0-1_armhf.deb](https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_armhf.deb) | 1.2 MiB | `runtime/deb/armhf` |
 
 ## Improve this data
 
@@ -91,4 +91,4 @@ Install metadata for rage lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:21:36Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:32:42Z._
