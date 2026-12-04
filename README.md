@@ -14,11 +14,11 @@ x install rage
 
 ## Code insight
 
-Total: **20,068** lines of code across **144** files in the top 5 languages.
+Total: **20,072** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 15,561 | 626 | 1,971 | 63 |
+| Rust | 15,565 | 626 | 1,972 | 63 |
 | FreeMarker | 2,400 | 0 | 969 | 14 |
 | Toml | 2,094 | 99 | 406 | 65 |
 | Pan | 10 | 3 | 7 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.13.0` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 3,759 · **Forks**: 174 · **Open issues**: 237 · **Contributors**: 38
+- **Stars**: 3,764 · **Forks**: 173 · **Open issues**: 237 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 340 · **Open PRs**: 19 · **Closed issues**: 194 · **Open issues**: 43 · **Commits**: 1598
+- **Releases**: 27 · **Merged PRs**: 341 · **Open PRs**: 18 · **Closed issues**: 194 · **Open issues**: 43 · **Commits**: 1600
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 10 | 2 | 3 | 1 | 47 |
-| last60d | 2026-10-03 | 1 | 10 | 2 | 6 | 1 | 47 |
-| 90d | 2026-09-03 | 1 | 10 | 2 | 8 | 3 | 47 |
-| last180d | 2026-06-05 | 5 | 19 | 5 | 13 | 4 | 72 |
-| 360d | 2025-12-07 | 6 | 31 | 7 | 23 | 6 | 115 |
-| last720d | 2024-12-12 | 9 | 38 | 12 | 31 | 15 | 181 |
+| 30d | 2026-11-04 | 1 | 11 | 1 | 3 | 1 | 48 |
+| last60d | 2026-10-05 | 1 | 11 | 1 | 6 | 1 | 48 |
+| 90d | 2026-09-05 | 1 | 11 | 1 | 8 | 1 | 48 |
+| last180d | 2026-06-07 | 5 | 20 | 4 | 13 | 4 | 73 |
+| 360d | 2025-12-09 | 6 | 32 | 6 | 22 | 6 | 116 |
+| last720d | 2024-12-14 | 9 | 39 | 11 | 31 | 15 | 183 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rage lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:32:42Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:03:42Z._
