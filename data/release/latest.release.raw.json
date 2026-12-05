@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1615396,
       "digest": "sha256:09368992bd5512e856ccb4e1c340db285a9734e2056e69cb148ee31a09aa241e",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-01T18:56:39Z",
       "updated_at": "2026-12-01T18:56:40Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_amd64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1392288,
       "digest": "sha256:937caedd0a5a4f3a3b4abed6a734179736a1a4b088f52ab39a5b2092e5dc149f",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-01T19:01:11Z",
       "updated_at": "2026-12-01T19:01:11Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_arm64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1326168,
       "digest": "sha256:86806d675bdbf8997034f8f04d0d8c0ec865fadd8090ded81aefaa267eea17cf",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-01T18:56:34Z",
       "updated_at": "2026-12-01T18:56:34Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-musl_0.13.0-1_armhf.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3007365,
       "digest": "sha256:d2a49d2b30ad8827a0e6f0d8f6932d7bc9126462fdfb214ad7a73758be524a7a",
-      "download_count": 52,
+      "download_count": 73,
       "created_at": "2026-12-01T18:56:08Z",
       "updated_at": "2026-12-01T18:56:08Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-arm64-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3261352,
       "digest": "sha256:f48eac81b9cfd73955e5290626ced1880a7a1191151e67e63520b5a59b19f614",
-      "download_count": 30,
+      "download_count": 74,
       "created_at": "2026-12-01T18:58:08Z",
       "updated_at": "2026-12-01T18:58:08Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-arm64-linux.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3174978,
       "digest": "sha256:49554e63a61420badfa80c018a29b063cf21ec4db22d5335291d8eebc3d42737",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-01T18:56:06Z",
       "updated_at": "2026-12-01T18:56:07Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-armv7-linux.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3187231,
       "digest": "sha256:e36bb5a4034032831bb1ad0cd25bb52436ee63ff428413842666488204355674",
-      "download_count": 20,
+      "download_count": 30,
       "created_at": "2026-12-01T19:01:27Z",
       "updated_at": "2026-12-01T19:01:27Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-darwin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5697512,
       "digest": "sha256:b1b17f1be957953f92540527cbf1deca282a58cba780221d5762483580d4a7af",
-      "download_count": 199,
+      "download_count": 402,
       "created_at": "2026-12-01T18:57:33Z",
       "updated_at": "2026-12-01T18:57:33Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-linux.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2675572,
       "digest": "sha256:61db312eafa0f8a3e15a027fb99016060da6587105c2cef8752f53979d4de42d",
-      "download_count": 149,
+      "download_count": 166,
       "created_at": "2026-12-01T18:56:43Z",
       "updated_at": "2026-12-01T18:56:44Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-windows.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2086584,
       "digest": "sha256:996f1468bb90c846bff3fda2a407d65907faecca859586b5a6d8a6ae80316566",
-      "download_count": 47,
+      "download_count": 62,
       "created_at": "2026-12-01T18:57:41Z",
       "updated_at": "2026-12-01T18:57:41Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_amd64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1366784,
       "digest": "sha256:5328a8906a2014b246d655ae1c87b24327730fb825a492fe6e7ed43ee0e2c7ba",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-01T19:00:35Z",
       "updated_at": "2026-12-01T19:00:36Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_arm64.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1294728,
       "digest": "sha256:07a0ccf1e67d5b727fa83feda2bbeef5966e1e9e25eedff7e90c26c96caa99ea",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-01T18:56:50Z",
       "updated_at": "2026-12-01T18:56:50Z",
       "browser_download_url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_armhf.deb"
