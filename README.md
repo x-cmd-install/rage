@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,818 · **Forks**: 174 · **Open issues**: 240 · **Contributors**: 39
+- **Stars**: 3,823 · **Forks**: 173 · **Open issues**: 240 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 341 · **Open PRs**: 21 · **Closed issues**: 194 · **Open issues**: 46 · **Commits**: 1600
+- **Releases**: 27 · **Merged PRs**: 341 · **Open PRs**: 20 · **Closed issues**: 194 · **Open issues**: 46 · **Commits**: 1600
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 11 | 4 | 1 | 3 | 48 |
-| last60d | 2026-10-24 | 1 | 11 | 4 | 3 | 4 | 48 |
-| 90d | 2026-09-24 | 1 | 11 | 4 | 7 | 4 | 48 |
-| last180d | 2026-06-26 | 5 | 20 | 7 | 12 | 6 | 73 |
-| 360d | 2025-12-28 | 6 | 32 | 9 | 22 | 9 | 116 |
-| last720d | 2025-01-02 | 6 | 38 | 14 | 31 | 18 | 181 |
+| 30d | 2026-11-24 | 1 | 11 | 4 | 1 | 3 | 48 |
+| last60d | 2026-10-25 | 1 | 11 | 4 | 3 | 4 | 48 |
+| 90d | 2026-09-25 | 1 | 11 | 4 | 7 | 4 | 48 |
+| last180d | 2026-06-27 | 5 | 20 | 7 | 12 | 6 | 73 |
+| 360d | 2025-12-29 | 6 | 32 | 8 | 22 | 9 | 116 |
+| last720d | 2025-01-03 | 6 | 38 | 13 | 31 | 18 | 181 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rage lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:09:50Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:06:25Z._
